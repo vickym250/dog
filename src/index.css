@@ -1,0 +1,13 @@
+@import "tailwindcss";
+.background{
+    background-image: url('./assets/hero.png');
+    background-size: cover;
+    background-position: center;
+}
+.background1{
+  background-color: red;
+}
+.card{
+  background-image: url('./assets/card.png');
+  background-repeat: no-repeat;
+}
